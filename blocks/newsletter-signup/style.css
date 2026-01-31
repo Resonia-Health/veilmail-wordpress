@@ -1,0 +1,332 @@
+/**
+ * Newsletter Signup Block - Frontend Styles
+ *
+ * @package VeilMail
+ */
+
+/* ==========================================================================
+   Base Styles
+   ========================================================================== */
+
+.veil-mail-signup {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+    line-height: 1.6;
+}
+
+.veil-mail-signup__title {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin: 0 0 0.5rem;
+    color: inherit;
+}
+
+.veil-mail-signup__description {
+    font-size: 1rem;
+    margin: 0 0 1.25rem;
+    opacity: 0.8;
+    color: inherit;
+}
+
+.veil-mail-signup__form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.veil-mail-signup__field {
+    flex: 1 1 200px;
+    min-width: 0;
+}
+
+.veil-mail-signup__input {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    font-size: 1rem;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    background: #fff;
+    color: #1f2937;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    box-sizing: border-box;
+}
+
+.veil-mail-signup__input:focus {
+    outline: none;
+    border-color: #6366f1;
+    box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1);
+}
+
+.veil-mail-signup__input::placeholder {
+    color: #9ca3af;
+}
+
+.veil-mail-signup__button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    font-weight: 500;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: transform 0.1s, box-shadow 0.2s, opacity 0.2s;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.veil-mail-signup__button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.veil-mail-signup__button:active {
+    transform: translateY(0);
+}
+
+.veil-mail-signup__button:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.veil-mail-signup__button-text {
+    display: inline;
+}
+
+.veil-mail-signup__spinner {
+    display: inline-flex;
+    align-items: center;
+}
+
+.veil-mail-signup__spinner-icon {
+    animation: veil-mail-spin 1s linear infinite;
+}
+
+@keyframes veil-mail-spin {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+.veil-mail-signup__message {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border-radius: 6px;
+    font-size: 0.9375rem;
+    margin-top: 0.5rem;
+}
+
+.veil-mail-signup__message--success {
+    background: #d1fae5;
+    color: #065f46;
+    border: 1px solid #a7f3d0;
+}
+
+.veil-mail-signup__message--error {
+    background: #fee2e2;
+    color: #991b1b;
+    border: 1px solid #fecaca;
+}
+
+/* ==========================================================================
+   Alignment Variants
+   ========================================================================== */
+
+.veil-mail-signup--align-left {
+    text-align: left;
+}
+
+.veil-mail-signup--align-center {
+    text-align: center;
+}
+
+.veil-mail-signup--align-center .veil-mail-signup__form {
+    justify-content: center;
+}
+
+.veil-mail-signup--align-right {
+    text-align: right;
+}
+
+.veil-mail-signup--align-right .veil-mail-signup__form {
+    justify-content: flex-end;
+}
+
+/* ==========================================================================
+   Style Variants
+   ========================================================================== */
+
+/* Default Style */
+.veil-mail-signup--default {
+    padding: 1.5rem;
+    background: #f9fafb;
+    border-radius: 8px;
+}
+
+/* Inline Style - Horizontal form */
+.veil-mail-signup--inline .veil-mail-signup__form {
+    flex-wrap: nowrap;
+    gap: 0;
+}
+
+.veil-mail-signup--inline .veil-mail-signup__field {
+    flex: 1 1 auto;
+}
+
+.veil-mail-signup--inline .veil-mail-signup__input {
+    border-radius: 6px 0 0 6px;
+    border-right: none;
+}
+
+.veil-mail-signup--inline .veil-mail-signup__input--name {
+    border-radius: 6px 0 0 6px;
+}
+
+.veil-mail-signup--inline .veil-mail-signup__field--email .veil-mail-signup__input {
+    border-radius: 0;
+}
+
+.veil-mail-signup--inline .veil-mail-signup__button {
+    border-radius: 0 6px 6px 0;
+}
+
+/* If only email field (no name), email input gets left radius */
+.veil-mail-signup--inline .veil-mail-signup__field--email:first-child .veil-mail-signup__input {
+    border-radius: 6px 0 0 6px;
+}
+
+/* Card Style */
+.veil-mail-signup--card {
+    padding: 2rem;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    border: 1px solid #e5e7eb;
+}
+
+.veil-mail-signup--card .veil-mail-signup__title {
+    font-size: 1.75rem;
+}
+
+.veil-mail-signup--card .veil-mail-signup__form {
+    flex-direction: column;
+}
+
+.veil-mail-signup--card .veil-mail-signup__field {
+    flex: none;
+    width: 100%;
+}
+
+.veil-mail-signup--card .veil-mail-signup__button {
+    width: 100%;
+    padding: 1rem 1.5rem;
+    margin-top: 0.5rem;
+}
+
+/* Minimal Style */
+.veil-mail-signup--minimal {
+    padding: 0;
+    background: transparent;
+}
+
+.veil-mail-signup--minimal .veil-mail-signup__title {
+    font-size: 1.125rem;
+    font-weight: 500;
+}
+
+.veil-mail-signup--minimal .veil-mail-signup__description {
+    font-size: 0.875rem;
+    margin-bottom: 1rem;
+}
+
+.veil-mail-signup--minimal .veil-mail-signup__input {
+    border: none;
+    border-bottom: 2px solid #d1d5db;
+    border-radius: 0;
+    padding: 0.5rem 0;
+    background: transparent;
+}
+
+.veil-mail-signup--minimal .veil-mail-signup__input:focus {
+    border-bottom-color: #6366f1;
+    box-shadow: none;
+}
+
+.veil-mail-signup--minimal .veil-mail-signup__button {
+    border-radius: 4px;
+    padding: 0.5rem 1rem;
+    font-size: 0.875rem;
+}
+
+/* ==========================================================================
+   Responsive
+   ========================================================================== */
+
+@media (max-width: 600px) {
+    .veil-mail-signup__form {
+        flex-direction: column;
+    }
+
+    .veil-mail-signup--inline .veil-mail-signup__form {
+        flex-direction: column;
+        gap: 0.75rem;
+    }
+
+    .veil-mail-signup--inline .veil-mail-signup__input,
+    .veil-mail-signup--inline .veil-mail-signup__button {
+        border-radius: 6px;
+    }
+
+    .veil-mail-signup--inline .veil-mail-signup__input {
+        border-right: 1px solid #d1d5db;
+    }
+
+    .veil-mail-signup__button {
+        width: 100%;
+    }
+}
+
+/* ==========================================================================
+   Dark Mode Support
+   ========================================================================== */
+
+@media (prefers-color-scheme: dark) {
+    .veil-mail-signup--default {
+        background: #1f2937;
+        color: #f9fafb;
+    }
+
+    .veil-mail-signup--card {
+        background: #1f2937;
+        color: #f9fafb;
+        border-color: #374151;
+    }
+
+    .veil-mail-signup__input {
+        background: #374151;
+        color: #f9fafb;
+        border-color: #4b5563;
+    }
+
+    .veil-mail-signup__input::placeholder {
+        color: #9ca3af;
+    }
+
+    .veil-mail-signup--minimal .veil-mail-signup__input {
+        background: transparent;
+        border-bottom-color: #4b5563;
+    }
+
+    .veil-mail-signup__message--success {
+        background: #065f46;
+        color: #d1fae5;
+        border-color: #047857;
+    }
+
+    .veil-mail-signup__message--error {
+        background: #7f1d1d;
+        color: #fee2e2;
+        border-color: #991b1b;
+    }
+}

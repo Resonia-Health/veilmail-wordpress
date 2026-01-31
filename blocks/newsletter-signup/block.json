@@ -1,0 +1,82 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 3,
+    "name": "veil-mail/newsletter-signup",
+    "version": "1.0.0",
+    "title": "Newsletter Signup",
+    "category": "widgets",
+    "icon": "email-alt",
+    "description": "A customizable newsletter signup form powered by Veil Mail.",
+    "keywords": ["newsletter", "email", "subscribe", "veil", "signup", "optin"],
+    "textdomain": "veil-mail",
+    "attributes": {
+        "audienceId": {
+            "type": "string",
+            "default": ""
+        },
+        "title": {
+            "type": "string",
+            "default": "Subscribe to our newsletter"
+        },
+        "description": {
+            "type": "string",
+            "default": "Get the latest updates delivered straight to your inbox."
+        },
+        "buttonText": {
+            "type": "string",
+            "default": "Subscribe"
+        },
+        "successMessage": {
+            "type": "string",
+            "default": "Thanks for subscribing!"
+        },
+        "showNameField": {
+            "type": "boolean",
+            "default": false
+        },
+        "namePlaceholder": {
+            "type": "string",
+            "default": "Your name"
+        },
+        "emailPlaceholder": {
+            "type": "string",
+            "default": "Your email address"
+        },
+        "alignment": {
+            "type": "string",
+            "default": "left"
+        },
+        "style": {
+            "type": "string",
+            "default": "default"
+        },
+        "backgroundColor": {
+            "type": "string",
+            "default": ""
+        },
+        "textColor": {
+            "type": "string",
+            "default": ""
+        },
+        "buttonColor": {
+            "type": "string",
+            "default": "#6366f1"
+        },
+        "buttonTextColor": {
+            "type": "string",
+            "default": "#ffffff"
+        }
+    },
+    "supports": {
+        "html": false,
+        "align": ["wide", "full"],
+        "spacing": {
+            "padding": true,
+            "margin": true
+        }
+    },
+    "editorScript": "file:./index.js",
+    "editorStyle": "file:./editor.css",
+    "style": "file:./style.css",
+    "render": "file:./render.php"
+}

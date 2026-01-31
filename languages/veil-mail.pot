@@ -1,0 +1,491 @@
+# Copyright (C) 2024 Resonia Inc
+# This file is distributed under the same license as the Veil Mail plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: Veil Mail 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/resonia/veil-mail/issues\n"
+"POT-Creation-Date: 2024-01-04 00:00:00+00:00\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"X-Generator: Claude Code\n"
+"X-Domain: veil-mail\n"
+
+#: veil-mail.php:5
+msgid "Veil Mail"
+msgstr ""
+
+#: veil-mail.php:6
+msgid "Secure email delivery with automatic PII protection. Replace wp_mail with Veil Mail for better deliverability and compliance."
+msgstr ""
+
+#: includes/class-veil-admin.php
+msgid "Settings"
+msgstr ""
+
+#: includes/class-veil-admin.php
+msgid "Email Log"
+msgstr ""
+
+#: includes/class-veil-admin.php
+msgid "API Configuration"
+msgstr ""
+
+#: includes/class-veil-admin.php
+msgid "Connect your Veil Mail account. Get your API key from the Veil Mail dashboard."
+msgstr ""
+
+#: includes/class-veil-admin.php
+msgid "API Key"
+msgstr ""
+
+#: includes/class-veil-admin.php
+msgid "API URL"
+msgstr ""
+
+#: includes/class-veil-admin.php
+msgid "Email Settings"
+msgstr ""
+
+#: includes/class-veil-admin.php
+msgid "Configure the default sender information for your emails."
+msgstr ""
+
+#: includes/class-veil-admin.php
+msgid "From Email"
+msgstr ""
+
+#: includes/class-veil-admin.php
+msgid "From Name"
+msgstr ""
+
+#: includes/class-veil-admin.php
+msgid "Features"
+msgstr ""
+
+#: includes/class-veil-admin.php
+msgid "Enable or disable Veil Mail features."
+msgstr ""
+
+#: includes/class-veil-admin.php
+msgid "Replace wp_mail()"
+msgstr ""
+
+#: includes/class-veil-admin.php
+msgid "Form Integrations"
+msgstr ""
+
+#: includes/class-veil-admin.php
+msgid "User Sync"
+msgstr ""
+
+#: includes/class-veil-admin.php
+msgid "Email Logging"
+msgstr ""
+
+#: includes/class-veil-admin.php
+msgid "Test Connection"
+msgstr ""
+
+#: includes/class-veil-admin.php
+msgid "Get your API key from the %sVeil Mail dashboard%s."
+msgstr ""
+
+#: includes/class-veil-admin.php
+msgid "Only change this if you have a custom Veil Mail installation."
+msgstr ""
+
+#: includes/class-veil-admin.php
+msgid "The email address that will appear in the \"From\" field. Must be from a verified domain."
+msgstr ""
+
+#: includes/class-veil-admin.php
+msgid "The name that will appear in the \"From\" field."
+msgstr ""
+
+#: includes/class-veil-admin.php
+msgid "Send all WordPress emails through Veil Mail"
+msgstr ""
+
+#: includes/class-veil-admin.php
+msgid "When enabled, all emails sent via wp_mail() will be routed through Veil Mail."
+msgstr ""
+
+#: includes/class-veil-admin.php
+msgid "Enable form integrations"
+msgstr ""
+
+#: includes/class-veil-admin.php
+msgid "Integrate with Contact Form 7, WPForms, and Gravity Forms to sync subscribers."
+msgstr ""
+
+#: includes/class-veil-admin.php
+msgid "Sync WordPress users to Veil Mail"
+msgstr ""
+
+#: includes/class-veil-admin.php
+msgid "Automatically add new WordPress users to a Veil Mail audience."
+msgstr ""
+
+#: includes/class-veil-admin.php
+msgid "Log sent emails"
+msgstr ""
+
+#: includes/class-veil-admin.php
+msgid "Keep a log of emails sent through Veil Mail for debugging and tracking."
+msgstr ""
+
+#: includes/class-veil-admin.php
+msgid "Testing connection..."
+msgstr ""
+
+#: includes/class-veil-admin.php
+msgid "Connection successful!"
+msgstr ""
+
+#: includes/class-veil-admin.php
+msgid "Connection failed:"
+msgstr ""
+
+#: includes/class-veil-admin.php
+msgid "Sending test email..."
+msgstr ""
+
+#: includes/class-veil-admin.php
+msgid "Test email sent!"
+msgstr ""
+
+#: includes/class-veil-admin.php
+msgid "Failed to send:"
+msgstr ""
+
+#: includes/class-veil-admin.php
+msgid "Loading template preview..."
+msgstr ""
+
+#: includes/class-veil-admin.php
+msgid "Failed to load template:"
+msgstr ""
+
+#: includes/class-veil-admin.php
+msgid "Please select a template first."
+msgstr ""
+
+#: includes/class-veil-admin.php
+msgid "Permission denied."
+msgstr ""
+
+#: includes/class-veil-admin.php
+msgid "Test email sent successfully!"
+msgstr ""
+
+#: includes/class-veil-admin.php
+msgid "Template Preview"
+msgstr ""
+
+#: includes/class-veil-admin.php
+msgid "Close"
+msgstr ""
+
+#: includes/class-veil-admin.php
+msgid "HTML"
+msgstr ""
+
+#: includes/class-veil-admin.php
+msgid "Plain Text"
+msgstr ""
+
+#: includes/class-veil-admin.php
+msgid "Loading preview..."
+msgstr ""
+
+#: includes/class-veil-admin.php
+msgid "Subject:"
+msgstr ""
+
+#: includes/class-veil-admin.php
+msgid "Untitled Template"
+msgstr ""
+
+#: includes/class-veil-admin.php
+msgid "Template ID is required."
+msgstr ""
+
+#: includes/class-veil-api.php
+msgid "Veil Mail API key is not configured."
+msgstr ""
+
+#: includes/class-veil-api.php
+msgid "API request failed"
+msgstr ""
+
+#: includes/class-veil-api.php
+msgid "[%s] Test Email from Veil Mail Plugin"
+msgstr ""
+
+#: includes/class-veil-api.php
+msgid "Test Email Successful!"
+msgstr ""
+
+#: includes/class-veil-webhooks.php
+msgid "Webhook URL"
+msgstr ""
+
+#: includes/class-veil-webhooks.php
+msgid "Configure this URL in your Veil Mail dashboard to receive email status updates: %s"
+msgstr ""
+
+#: includes/class-veil-webhooks.php
+msgid "Webhook Secret"
+msgstr ""
+
+#: includes/class-veil-webhooks.php
+msgid "Enter the webhook signing secret from your Veil Mail dashboard for secure verification."
+msgstr ""
+
+#: templates/admin/woocommerce-settings.php
+msgid "WooCommerce Integration"
+msgstr ""
+
+#: templates/admin/woocommerce-settings.php
+msgid "Configure how Veil Mail integrates with WooCommerce for order emails and customer sync."
+msgstr ""
+
+#: templates/admin/woocommerce-settings.php
+msgid "Override WooCommerce Emails"
+msgstr ""
+
+#: templates/admin/woocommerce-settings.php
+msgid "Send all WooCommerce emails through Veil Mail"
+msgstr ""
+
+#: templates/admin/woocommerce-settings.php
+msgid "When enabled, WooCommerce emails will use the Veil Mail API instead of wp_mail()."
+msgstr ""
+
+#: templates/admin/woocommerce-settings.php
+msgid "Customer Sync Audience"
+msgstr ""
+
+#: templates/admin/woocommerce-settings.php
+msgid "— Select Audience —"
+msgstr ""
+
+#: templates/admin/woocommerce-settings.php
+msgid "WooCommerce customers will be synced to this audience with purchase data."
+msgstr ""
+
+#: templates/admin/woocommerce-settings.php
+msgid "No audiences found."
+msgstr ""
+
+#: templates/admin/woocommerce-settings.php
+msgid "Create an audience"
+msgstr ""
+
+#: templates/admin/woocommerce-settings.php
+msgid "Order Emails"
+msgstr ""
+
+#: templates/admin/woocommerce-settings.php
+msgid "Order Confirmation"
+msgstr ""
+
+#: templates/admin/woocommerce-settings.php
+msgid "Send order confirmation emails"
+msgstr ""
+
+#: templates/admin/woocommerce-settings.php
+msgid "Template:"
+msgstr ""
+
+#: templates/admin/woocommerce-settings.php
+msgid "— Use Default —"
+msgstr ""
+
+#: templates/admin/woocommerce-settings.php
+msgid "Order Complete"
+msgstr ""
+
+#: templates/admin/woocommerce-settings.php
+msgid "Send order complete emails"
+msgstr ""
+
+#: templates/admin/woocommerce-settings.php
+msgid "Refund Notification"
+msgstr ""
+
+#: templates/admin/woocommerce-settings.php
+msgid "Send refund notification emails"
+msgstr ""
+
+#: templates/admin/woocommerce-settings.php
+msgid "Marketing Automation"
+msgstr ""
+
+#: templates/admin/woocommerce-settings.php
+msgid "Review Requests"
+msgstr ""
+
+#: templates/admin/woocommerce-settings.php
+msgid "Send review request emails after order completion"
+msgstr ""
+
+#: templates/admin/woocommerce-settings.php
+msgid "Send after:"
+msgstr ""
+
+#: templates/admin/woocommerce-settings.php
+msgid "3 days"
+msgstr ""
+
+#: templates/admin/woocommerce-settings.php
+msgid "7 days"
+msgstr ""
+
+#: templates/admin/woocommerce-settings.php
+msgid "14 days"
+msgstr ""
+
+#: templates/admin/woocommerce-settings.php
+msgid "21 days"
+msgstr ""
+
+#: templates/admin/woocommerce-settings.php
+msgid "30 days"
+msgstr ""
+
+#: templates/admin/woocommerce-settings.php
+msgid "Abandoned Cart"
+msgstr ""
+
+#: templates/admin/woocommerce-settings.php
+msgid "Send abandoned cart recovery emails"
+msgstr ""
+
+#: templates/admin/woocommerce-settings.php
+msgid "1 hour"
+msgstr ""
+
+#: templates/admin/woocommerce-settings.php
+msgid "3 hours"
+msgstr ""
+
+#: templates/admin/woocommerce-settings.php
+msgid "6 hours"
+msgstr ""
+
+#: templates/admin/woocommerce-settings.php
+msgid "12 hours"
+msgstr ""
+
+#: templates/admin/woocommerce-settings.php
+msgid "24 hours"
+msgstr ""
+
+#: templates/admin/woocommerce-settings.php
+msgid "48 hours"
+msgstr ""
+
+#: templates/admin/woocommerce-settings.php
+msgid "Emails are sent when a customer adds items to cart, enters their email at checkout, but doesn't complete the purchase."
+msgstr ""
+
+#: templates/admin/woocommerce-settings.php
+msgid "Cart Recovery Stats"
+msgstr ""
+
+#: templates/admin/woocommerce-settings.php
+msgid "Orders recovered through abandoned cart emails will be tagged in WooCommerce with \"Recovered via Veil Mail\"."
+msgstr ""
+
+#: templates/admin/woocommerce-settings.php
+msgid "Preview Template"
+msgstr ""
+
+#: templates/admin/log.php
+msgid "Search by recipient or subject"
+msgstr ""
+
+#: templates/admin/log.php
+msgid "Search"
+msgstr ""
+
+#: templates/admin/log.php
+msgid "All Statuses"
+msgstr ""
+
+#: templates/admin/log.php
+msgid "Sent"
+msgstr ""
+
+#: templates/admin/log.php
+msgid "Delivered"
+msgstr ""
+
+#: templates/admin/log.php
+msgid "Opened"
+msgstr ""
+
+#: templates/admin/log.php
+msgid "Clicked"
+msgstr ""
+
+#: templates/admin/log.php
+msgid "Bounced"
+msgstr ""
+
+#: templates/admin/log.php
+msgid "Failed"
+msgstr ""
+
+#: templates/admin/log.php
+msgid "Filter"
+msgstr ""
+
+#: templates/admin/log.php
+msgid "Export CSV"
+msgstr ""
+
+#: templates/admin/log.php
+msgid "Email ID"
+msgstr ""
+
+#: templates/admin/log.php
+msgid "Recipient"
+msgstr ""
+
+#: templates/admin/log.php
+msgid "Status"
+msgstr ""
+
+#: templates/admin/log.php
+msgid "Date"
+msgstr ""
+
+#: templates/admin/log.php
+msgid "No emails logged yet."
+msgstr ""
+
+#: templates/admin/log.php
+msgid "Webhook URL for status updates:"
+msgstr ""
+
+#: includes/integrations/class-woocommerce.php
+msgid "Complete Your Purchase"
+msgstr ""
+
+#: includes/integrations/class-woocommerce.php
+msgid "You left something behind!"
+msgstr ""
+
+#: includes/integrations/class-woocommerce.php
+msgid "Return to your cart"
+msgstr ""
+
+#: includes/integrations/class-woocommerce.php
+msgid "Complete your order now"
+msgstr ""

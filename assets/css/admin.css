@@ -1,0 +1,368 @@
+/**
+ * Veil Mail Admin Styles
+ *
+ * @package VeilMail
+ */
+
+/* ==========================================================================
+   General Admin Styles
+   ========================================================================== */
+
+.veil-mail-status {
+    display: inline-block;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.veil-mail-status--success {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.veil-mail-status--warning {
+    background-color: #fff3cd;
+    color: #856404;
+}
+
+.veil-mail-status--error {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+.veil-mail-status--info {
+    background-color: #d1ecf1;
+    color: #0c5460;
+}
+
+/* ==========================================================================
+   Modal Styles
+   ========================================================================== */
+
+.veil-mail-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 100000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.veil-mail-modal-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.6);
+}
+
+.veil-mail-modal-content {
+    position: relative;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+    width: 90%;
+    max-width: 900px;
+    max-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.veil-mail-modal-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 20px;
+    border-bottom: 1px solid #e2e4e7;
+    background: #f6f7f7;
+}
+
+.veil-mail-modal-header h2 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 600;
+    color: #1e1e1e;
+}
+
+.veil-mail-modal-close {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 4px;
+    color: #646970;
+    border-radius: 4px;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.veil-mail-modal-close:hover {
+    background: #dcdcde;
+    color: #1e1e1e;
+}
+
+.veil-mail-modal-close .dashicons {
+    font-size: 20px;
+    width: 20px;
+    height: 20px;
+}
+
+.veil-mail-modal-tabs {
+    display: flex;
+    padding: 0 20px;
+    border-bottom: 1px solid #e2e4e7;
+    background: #f6f7f7;
+}
+
+.veil-mail-tab {
+    background: none;
+    border: none;
+    padding: 12px 16px;
+    font-size: 13px;
+    font-weight: 500;
+    color: #646970;
+    cursor: pointer;
+    border-bottom: 2px solid transparent;
+    margin-bottom: -1px;
+    transition: color 0.2s, border-color 0.2s;
+}
+
+.veil-mail-tab:hover {
+    color: #1e1e1e;
+}
+
+.veil-mail-tab.active {
+    color: #2271b1;
+    border-bottom-color: #2271b1;
+}
+
+.veil-mail-modal-body {
+    flex: 1;
+    overflow: auto;
+    padding: 20px;
+    min-height: 400px;
+}
+
+.veil-mail-modal-loading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 60px 20px;
+    color: #646970;
+}
+
+.veil-mail-modal-loading .spinner {
+    float: none;
+    margin: 0;
+}
+
+.veil-mail-preview-subject {
+    padding: 12px 16px;
+    background: #f6f7f7;
+    border-radius: 6px;
+    margin-bottom: 16px;
+}
+
+.veil-mail-preview-subject strong {
+    margin-right: 8px;
+    color: #646970;
+}
+
+.veil-mail-preview-panel {
+    background: #fff;
+    border: 1px solid #e2e4e7;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+#veil-mail-preview-iframe {
+    width: 100%;
+    height: 500px;
+    border: none;
+    display: block;
+}
+
+#veil-mail-preview-text-content {
+    margin: 0;
+    padding: 16px;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    font-family: monospace;
+    font-size: 13px;
+    line-height: 1.6;
+    background: #f6f7f7;
+    color: #1e1e1e;
+    max-height: 500px;
+    overflow: auto;
+}
+
+/* ==========================================================================
+   Preview Button Styles
+   ========================================================================== */
+
+.veil-mail-preview-btn {
+    margin-left: 8px;
+    vertical-align: middle;
+}
+
+.veil-mail-preview-btn .dashicons {
+    font-size: 16px;
+    width: 16px;
+    height: 16px;
+    vertical-align: middle;
+}
+
+/* Template selector with preview button wrapper */
+.veil-mail-template-select-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.veil-mail-template-select-wrapper select {
+    flex: 1;
+}
+
+/* ==========================================================================
+   Email Log Styles
+   ========================================================================== */
+
+.veil-mail-log-filters {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 16px;
+    flex-wrap: wrap;
+}
+
+.veil-mail-log-filters .search-box {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.veil-mail-log-status {
+    display: inline-block;
+    padding: 3px 8px;
+    border-radius: 3px;
+    font-size: 11px;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+
+.veil-mail-log-status--sent,
+.veil-mail-log-status--delivered {
+    background: #d4edda;
+    color: #155724;
+}
+
+.veil-mail-log-status--opened,
+.veil-mail-log-status--clicked {
+    background: #cce5ff;
+    color: #004085;
+}
+
+.veil-mail-log-status--bounced,
+.veil-mail-log-status--failed,
+.veil-mail-log-status--complained {
+    background: #f8d7da;
+    color: #721c24;
+}
+
+.veil-mail-log-status--pending {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.veil-mail-tracking-timestamps {
+    font-size: 11px;
+    color: #646970;
+    margin-top: 4px;
+}
+
+.veil-mail-tracking-timestamps .dashicons {
+    font-size: 14px;
+    width: 14px;
+    height: 14px;
+    vertical-align: text-bottom;
+    margin-right: 2px;
+}
+
+/* ==========================================================================
+   Notice Styles
+   ========================================================================== */
+
+.veil-mail-notice {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 12px 16px;
+    margin: 16px 0;
+    border-radius: 4px;
+    border-left: 4px solid;
+}
+
+.veil-mail-notice--info {
+    background: #f0f6fc;
+    border-left-color: #2271b1;
+}
+
+.veil-mail-notice--success {
+    background: #d4edda;
+    border-left-color: #46b450;
+}
+
+.veil-mail-notice--warning {
+    background: #fff8e5;
+    border-left-color: #dba617;
+}
+
+.veil-mail-notice--error {
+    background: #fcf0f1;
+    border-left-color: #d63638;
+}
+
+.veil-mail-notice .dashicons {
+    margin-top: 2px;
+    color: inherit;
+}
+
+.veil-mail-notice code {
+    background: rgba(0, 0, 0, 0.07);
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-size: 12px;
+}
+
+/* ==========================================================================
+   Responsive
+   ========================================================================== */
+
+@media screen and (max-width: 782px) {
+    .veil-mail-modal-content {
+        width: 95%;
+        max-height: 90vh;
+    }
+
+    .veil-mail-modal-header {
+        padding: 12px 16px;
+    }
+
+    .veil-mail-modal-body {
+        padding: 16px;
+    }
+
+    #veil-mail-preview-iframe {
+        height: 400px;
+    }
+
+    .veil-mail-log-filters {
+        flex-direction: column;
+        align-items: stretch;
+    }
+}

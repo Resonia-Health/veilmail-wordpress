@@ -1,0 +1,43 @@
+/**
+ * Newsletter Signup Block - Editor Styles
+ *
+ * @package VeilMail
+ */
+
+/* Preview form in editor should not be interactive */
+.veil-mail-signup__form--preview {
+    pointer-events: none;
+}
+
+.veil-mail-signup__form--preview .veil-mail-signup__input,
+.veil-mail-signup__form--preview .veil-mail-signup__button {
+    opacity: 0.9;
+}
+
+/* Make sure the block has proper selection styling */
+.wp-block-veil-mail-newsletter-signup {
+    position: relative;
+}
+
+/* Placeholder styling */
+.wp-block-veil-mail-newsletter-signup .components-placeholder {
+    min-height: 150px;
+}
+
+.wp-block-veil-mail-newsletter-signup .components-placeholder__fieldset {
+    max-width: 100%;
+}
+
+/* Inspector panel adjustments */
+.veil-mail-block-inspector .components-panel__body {
+    padding-bottom: 16px;
+}
+
+.veil-mail-block-inspector .components-select-control__input {
+    max-width: 100%;
+}
+
+/* Color settings panel */
+.veil-mail-block-inspector .components-circular-option-picker {
+    margin-top: 8px;
+}
